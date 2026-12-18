@@ -1,4 +1,4 @@
-# ![Chujai Bar POS — Sales and inventory at the counter](docs/neon/cover.svg)
+# ![Chujai Bar POS — Sales and inventory at the counter](docs/neon/cover.svg?v=cinema1)
 
 Run a sale from a browser. Staff can add products, apply a promotion at checkout and review the order later in the same browser profile.
 
